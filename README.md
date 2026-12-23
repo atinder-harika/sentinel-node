@@ -17,7 +17,7 @@ In an emergency, people need to know where to go right away, and responders need
 ```mermaid
 flowchart LR
     N1[Node 1: camera] -->|frame every 3 seconds| API[Next.js crisis loop]
-    API --> G[Gemini: threat check]
+    API --> G[Google Cloud Vision: threat check]
     G --> S[(Snowflake: event log)]
     API --> R[Gemini: evacuation message]
     R --> E[ElevenLabs: voice audio]
@@ -27,7 +27,7 @@ flowchart LR
 ```
 
 1. Each node captures a webcam frame and sends it to the server.
-2. Gemini checks the frame for a gun, fire or earthquake.
+2. Google Cloud Vision labels the frame, and the server looks for signs of a gun, fire, earthquake or injured person.
 3. A detected threat is logged in Snowflake.
 4. Gemini writes an evacuation message based on the threat location and a list of safe zones.
 5. ElevenLabs turns the message into speech, and the target node plays it aloud.
