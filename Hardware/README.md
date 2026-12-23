@@ -21,17 +21,17 @@ pip install -r requirements.txt
 ```bash
 # Windows (cmd)
 set NODE_ID=NODE-001
-set SENTINEL_SERVER_URL=https://sentinal-node-production.up.railway.app
+set SENTINEL_SERVER_URL=http://localhost:3000
 python node.py
 
 # Windows (PowerShell)
 $env:NODE_ID="NODE-001"
-$env:SENTINEL_SERVER_URL="https://sentinal-node-production.up.railway.app"
+$env:SENTINEL_SERVER_URL="http://localhost:3000"
 python node.py
 
 # macOS / Linux
 NODE_ID=NODE-001 \
-SENTINEL_SERVER_URL=https://sentinal-node-production.up.railway.app \
+SENTINEL_SERVER_URL=http://localhost:3000 \
 python node.py
 ```
 
@@ -71,7 +71,7 @@ to play).
 the next detected threat triggers a fresh Gemma + ElevenLabs run. Frames stay.
 
 ```bash
-curl -X DELETE https://sentinal-node-production.up.railway.app/api/node/frame
+curl -X DELETE http://localhost:3000/api/node/frame
 ```
 
 ## Solo testing on one laptop
@@ -127,7 +127,7 @@ When you commit, make sure both Dashboard/ and Hardware/ folders are in. The Rai
 Two-laptop deployed test
 Once Railway picks up the new build:
 
-Laptop 1 (detection): NODE_ID=NODE-001, SENTINEL_SERVER_URL=https://sentinal-node-production.up.railway.app, no INCLUDE_SOURCE. Run node.py.
+Laptop 1 (detection): NODE_ID=NODE-001, SENTINEL_SERVER_URL=http://localhost:3000, no INCLUDE_SOURCE. Run node.py.
 Laptop 2 (action): NODE_ID=NODE-002, same server URL, no INCLUDE_SOURCE. Run node.py.
 Open the deployed dashboard on either laptop or a third device.
 Hold the threat image to Laptop 1. NODE-001 tile turns red on the dashboard, arrow draws, IncidentLog gets the entry, Snowflake history records it. Laptop 2's terminal logs the dispatch and plays the ElevenLabs alarm. Laptop 1 stays silent (correct — source-node suppression).

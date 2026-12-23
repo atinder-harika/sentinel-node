@@ -2,6 +2,8 @@
 
 A hackathon prototype that turns ordinary cameras into an emergency network. When it spots a threat, it logs the event and speaks evacuation instructions through the nearest node.
 
+> **Status:** hackathon prototype from April 2026. Not maintained and not hosted, so the video is the best way to see it.
+
 [![Watch the demo](https://img.youtube.com/vi/GDGI76j2z4o/hqdefault.jpg)](https://www.youtube.com/watch?v=GDGI76j2z4o)
 
 [Watch the demo on YouTube](https://www.youtube.com/watch?v=GDGI76j2z4o)
@@ -33,7 +35,7 @@ flowchart LR
 
 ## The hardware pivot
 
-The original plan was a Raspberry Pi network with sensors. During the hackathon, networking problems and missing cables got in the way, so we dropped the Pi and ran the nodes on two laptops. The node script is a plain Python program, so it only needs a webcam and speakers.
+The original plan was a Raspberry Pi network with sensors. During the hackathon the venue Wi-Fi kept devices from reaching each other, so we couldn't log in to the Pi, and we had no cables. So we dropped the Pi and ran the nodes on two laptops. The node script is a plain Python program, so it only needs a webcam and speakers.
 
 ## Tech stack
 
