@@ -6,9 +6,9 @@ A hackathon prototype that turns ordinary cameras into an emergency network. Whe
 
 > **Status:** hackathon prototype from April 2026. Not maintained and not hosted, so the video is the best way to see it.
 
-[![Watch the demo](https://img.youtube.com/vi/GDGI76j2z4o/hqdefault.jpg)](https://www.youtube.com/watch?v=GDGI76j2z4o)
+[![Watch the demo](https://img.youtube.com/vi/9401rTEiluI/hqdefault.jpg)](https://youtu.be/9401rTEiluI)
 
-[Watch the demo on YouTube](https://www.youtube.com/watch?v=GDGI76j2z4o)
+[Watch the demo on YouTube](https://youtu.be/9401rTEiluI)
 
 ## Why
 
