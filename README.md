@@ -1,5 +1,7 @@
 # Sentinel Node
 
+[![CI](https://github.com/atinder-harika/sentinel-node/actions/workflows/ci.yml/badge.svg)](https://github.com/atinder-harika/sentinel-node/actions/workflows/ci.yml)
+
 A hackathon prototype that turns ordinary cameras into an emergency network. When it spots a threat, it logs the event and speaks evacuation instructions through the nearest node.
 
 > **Status:** hackathon prototype from April 2026. Not maintained and not hosted, so the video is the best way to see it.
